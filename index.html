@@ -1,0 +1,875 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link href="img/icon.png" rel="icon" type="image/png">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<title>Vauxhall Vehicles Jakarta - Authorized Main Dealer</title>
+  
+</head>
+<body>
+<div class="navbar" id="navbar">
+  <!-- Logo & Judul -->
+  <img src="img/image.png" alt="Logo" />
+  <h1 style="flex: 1;">Vauxhall Vehicles</h1>
+
+  <!-- Burger Menu (muncul di layar kecil) -->
+  <div class="burger" onclick="toggleNav()">
+    <div class="line"></div>
+    <div class="line"></div>
+    <div class="line"></div>
+  </div>
+
+  <!-- Link Navigasi -->
+  <div class="nav-links" id="navLinks">
+    <div class="dropdown">
+      <a href="#passengerCars">Cars</a>
+      <div class="dropdown-content">
+        <a href="#passengerCars">Hatchback & Sedan</a>
+        <a href="#hatchbackSedan">SUV & Crossover</a>
+        <a href="#suvCrossover">MPV</a>
+      </div>
+    </div>
+
+    <a href="#testimoni">Testimoni</a>
+    <a href="#simulasi">Simulasi Kredit</a>
+    <a href="#kontak">Kontak Kami</a>
+  </div>
+</div>
+
+
+<div class="carousel" id="carousel1">
+  <div class="carousel-track" id="carouselTrack1">
+    <div class="carousel-slide">
+      <div class="carousel-text custom-carousel-text">
+        <p class="highlight-text">Sales Dealer Resmi</p><br>
+        <h1 class="headline">Vauxhall Jalan Jakarta</h1><br>
+        <p class="subheadline">Mobil listrik baru termurah di Jakarta.</p>
+        <p class="subheadline">Tersedia mulai dari Rp 307.900.000</p>
+        <br><br>
+        <a href="https://wa.me/6281234567890?text=Hallo%20(Nama),%20Saya%20ingin%20menanyakan%20unit%20Vauxhall"
+          target="_blank"
+          class="wa-button">
+          <img src="https://img.icons8.com/ios-filled/24/ffffff/whatsapp.png" alt="WhatsApp Logo">
+          WhatsApp Sekarang
+        </a>
+      </div>
+      <img src="img/landing2.jpeg" alt="Promo Banner" class="banner-image" />
+    </div>
+  </div>
+</div>
+
+
+
+<!-- Section Promo -->
+<section class="promo-section">
+  <!-- Judul + Icon -->
+  <div class="promo-header">
+    <h3 class="promo-title">
+      <span class="promo-word">Promo</span> <span class="spesial-word">Spesial!</span>
+    </h3>
+  </div>
+
+  <!-- Grid Promo (gambar-gambar) -->
+  <div class="promo-grid">
+    <div><img src="img/promo1.png" alt="Promo 1" class="promo-image"></div>
+    <div><img src="img/promo2.png" alt="Promo 2" class="promo-image"></div>
+    <div><img src="img/promo3.png" alt="Promo 3" class="promo-image"></div>
+    <div><img src="img/promo4.png" alt="Promo 4" class="promo-image"></div>
+  </div>
+</section>
+
+
+<section class="video-section">
+  <div class="video-wrapper">
+    <iframe width="100%" height="500" 
+      src="https://www.youtube.com/embed/ZwJr_lu1w34?autoplay=1&mute=1&loop=1&playlist=ZwJr_lu1w34&controls=0&rel=0&modestbranding=1" 
+      title="YouTube video" 
+      frameborder="0" 
+      allow="autoplay; encrypted-media" 
+      allowfullscreen>
+    </iframe>
+  </div>
+</section>
+  
+  <div class="promo-header" style="margin-top: 50px;">
+    <h3 class="promo-title">
+      <span class="promo-word">Cek Koleksi</span> <span class="spesial-word"> Mobil Vauxhall</span>
+    </h3>
+  </div>
+  <div class="slider" id="slider">
+
+  <!-- Previews wrapper -->
+  <div class="previewTrack" id="previewTrack"></div>
+
+  <div class="slides" id="slides">
+    <div class="slide">
+      <div class="slideContent">
+        <div class="heroVisual"><img src="img/astra-yellow.png"></div>
+        <div class="heroCopy">
+          <div class="heroTop">
+            <span class="badge">full hybrid</span>
+            <div class="rating">
+              <span class="stars">★★★★☆</span>
+              <span class="reviews">312 ulasan</span>
+            </div>
+          </div>
+          <h2 class="heroTitle">VAUXHALL ASTRA</h2>
+          <a href="#" class="heroKicker">SEMUA TENTANG ASTRA <span class="arrow">→</span></a>
+          <p class="heroPrice"><span class="muted">mulai dari</span> Rp 420.000.000 <sup>*</sup></p>
+          <p class="heroNote">Astra Design 1.2 Turbo 110PS</p>
+          <p class="heroFoot">*Harga Rekomendasi Produsen, belum termasuk biaya tambahan & warna metallic.</p>
+          <nav class="heroLinks">
+            <a href="#" class="heroLink">STOK BARU & BEKAS TERSEDIA <span class="arrow">→</span></a>
+            <a href="#" class="heroLink">BANGUN VERSI ANDA <span class="arrow">→</span></a>
+          </nav>
+        </div>
+      </div>
+    </div>
+    <div class="slide">
+      <div class="slideContent">
+        <div class="heroVisual"><img src="img/grand-red.png"></div>
+        <div class="heroCopy">
+          <div class="heroTop">
+            <span class="badge">suv</span>
+            <div class="rating">
+              <span class="stars">★★★★★</span>
+              <span class="reviews">512 ulasan</span>
+            </div>
+          </div>
+          <h2 class="heroTitle">NEW GRANDLAND</h2>
+          <a href="#" class="heroKicker">SEMUA TENTANG GRANDLAND <span class="arrow">→</span></a>
+          <p class="heroPrice"><span class="muted">mulai dari</span> Rp 650.000.000 <sup>*</sup></p>
+          <p class="heroNote">Grandland Ultimate 1.6 Plug-in Hybrid</p>
+          <p class="heroFoot">*Harga Rekomendasi Produsen, belum termasuk biaya tambahan & warna metallic.</p>
+          <nav class="heroLinks">
+            <a href="#" class="heroLink">STOK BARU & BEKAS TERSEDIA <span class="arrow">→</span></a>
+            <a href="#" class="heroLink">BANGUN VERSI ANDA <span class="arrow">→</span></a>
+          </nav>
+        </div>
+      </div>
+    </div>
+    <div class="slide">
+      <div class="slideContent">
+        <div class="heroVisual"><img src="img/combo-blue.png"></div>
+        <div class="heroCopy">
+          <div class="heroTop">
+            <span class="badge">mpv</span>
+            <div class="rating">
+              <span class="stars">★★★☆☆</span>
+              <span class="reviews">189 ulasan</span>
+            </div>
+          </div>
+          <h2 class="heroTitle">COMBO LIFE</h2>
+          <a href="#" class="heroKicker">SEMUA TENTANG COMBO LIFE <span class="arrow">→</span></a>
+          <p class="heroPrice"><span class="muted">mulai dari</span> Rp 470.000.000 <sup>*</sup></p>
+          <p class="heroNote">Combo Life SE Turbo D 1.5</p>
+          <p class="heroFoot">*Harga Rekomendasi Produsen, belum termasuk biaya tambahan & warna metallic.</p>
+          <nav class="heroLinks">
+            <a href="#" class="heroLink">STOK BARU & BEKAS TERSEDIA <span class="arrow">→</span></a>
+            <a href="#" class="heroLink">BANGUN VERSI ANDA <span class="arrow">→</span></a>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <button class="nav prev" id="prevBtn">❮</button>
+  <button class="nav next" id="nextBtn">❯</button>
+    
+</div>
+<div class="see-more-wrapper">
+    <button id="seeMoreBtn" class="see-more-btn">Lihat Selengkapnya</button>
+  </div>
+<div id="allCarsSection" style="display: none;">
+
+<section id="passengerCars" class="passenger-cars-section">
+  <div class="promo-header">
+    <h3 class="promo-title">
+      <span class="promo-word">Semua Koleksi</span> <span class="spesial-word"> Mobil Vauxhall</span>
+    </h3>
+  </div>
+  <h2 class="passenger-subtitle">Hatchback & Sedan</h2>
+
+  <div class="passenger-grid">
+    <div class="car-card" onclick="toggleCarDetail(0)">
+      <img src="img/corsa-white.png" alt="Car 1">
+      <h2>Corsa</h2>
+      <p>Mulai dari Rp. 450.000.000</p>
+    </div>
+    <div class="car-card" onclick="toggleCarDetail(1)">
+      <img src="img/insignia-white.png" alt="Car 2">
+      <h2>Insignia</h2>
+      <p>Mulai dari Rp. 510.000.000</p>
+    </div>
+    <div class="car-card" onclick="toggleCarDetail(2)">
+      <img src="img/astra-white.png" alt="Car 3">
+      <h2>Astra</h2>
+      <p>Mulai dari Rp. 390.000.000</p>
+    </div>
+    <div class="car-card" onclick="toggleCarDetail(3)">
+      <img src="img/grand-white.png" alt="Car 4">
+      <h2>New Grandland</h2>
+      <p>Mulai dari Rp. 239.000.000</p>
+    </div>
+  </div>
+
+  <h3 id="carTitleTop" class="car-detail-title"></h3>
+  <div id="carDetail" class="car-detail-section">
+    <div class="car-detail-left">
+      <div id="colorCircles" class="color-circles-column"></div>
+    </div>
+    <div class="car-detail-right">
+      <img id="carImage" src="" alt="Mobil Detail">
+      <p id="carDescription" class="car-description"></p>
+    </div>
+  </div>
+</section>
+
+
+  
+<section id="hatchbackSedan" class="suv-section">
+  <h2 class="suv-title">SUV & Crossover</h2>
+
+  <div class="suv-grid-wrapper">
+    <div class="suv-grid">
+      <div onclick="toggleCarDetail(4, 'hatchbackSedan')" class="car-card">
+        <img src="img/mokka-white.png" alt="Car 4">
+        <h2>New Mokka</h2>
+        <p><strong>Mulai dari Rp. 600.000.000</strong></p>
+      </div>
+      <div onclick="toggleCarDetail(5, 'hatchbackSedan')" class="car-card">
+        <img src="img/grandx-white.png" alt="Car 5">
+        <h2>Grandland X</h2>
+        <p><strong>Mulai dari Rp. 500.000.000</strong></p>
+      </div>
+      <div onclick="toggleCarDetail(6, 'hatchbackSedan')" class="car-card">
+        <img src="img/cross-white.png" alt="Car 6">
+        <h2>Crossland</h2>
+        <p><strong>Mulai dari Rp. 490.000.000</strong></p>
+      </div>
+    </div>
+  </div>
+  <!-- Menambahkan title dan detail mobil untuk Hatchback & Sedan -->
+  <h3 id="carTitleTopHatchback" class="car-detail-title"></h3>
+  <div id="carDetailHatchback" class="car-detail-section">
+    <div class="car-detail-left">
+      <div id="colorCirclesHatchback" style="display: flex; flex-direction: column; gap: 10px;"></div>
+    </div>
+    <div class="car-detail-right">
+      <img id="carImageHatchback" src="" alt="Mobil Detail">
+      <p id="carDescriptionHatchback" class="car-description"></p>
+    </div>
+  </div>
+</section>
+
+<!-- Section SUV & Crossover -->
+<section id="suvCrossover" class="mpv-section">
+  <h2 class="mpv-title">MPV (Multi-Purpose Vehicle)</h2>
+
+  <div class="mpv-grid-wrapper">
+    <div class="mpv-grid">
+      <div onclick="toggleCarDetail(7, 'suvCrossover')" class="car-card">
+        <img src="img/combo-white.png" alt="Combo Life">
+        <h2>Combo Life</h2>
+        <p><strong>Mulai dari Rp. 870.000.000</strong></p>
+      </div>
+      <div onclick="toggleCarDetail(8, 'suvCrossover')" class="car-card">
+        <img src="img/viva-white.png" alt="Vivaro Life">
+        <h2>Vivaro Life</h2>
+        <p><strong>Mulai dari Rp. 910.000.000</strong></p>
+      </div>
+      <div onclick="toggleCarDetail(9, 'suvCrossover')" class="car-card">
+        <img src="img/cargo-white.png" alt="Combo Cargo">
+        <h2>Combo Cargo</h2>
+        <p><strong>Mulai dari Rp. 890.000.000</strong></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Detail mobil -->
+  <h3 id="carTitleTopSUV" class="car-detail-title"></h3>
+  <div id="carDetailSUV" class="car-detail-section">
+    <div class="car-detail-left">
+      <div id="colorCirclesSUV" class="color-circles-column"></div>
+    </div>
+    <div class="car-detail-right">
+      <img id="carImageSUV" src="" alt="Mobil Detail">
+      <p id="carDescriptionSUV" class="car-description"></p>
+    </div>
+  </div>
+</section>
+</div>
+
+  <div class="promo-header" style="margin-top:50px;">
+    <h3 class="promo-title">
+      <span class="promo-word">Komparasi Model</span> <span class="spesial-word"> Mobil Vauxhall</span>
+    </h3>
+  </div>
+ <div class="compare-wrapper">
+    <!-- Panel Kiri -->
+    <div class="compare-panel" id="leftPanel">
+      <button class="arrow-btn arrow-up" onclick="scrollCar('left', -1)">▲</button>
+      <div class="car-content">
+        <div class="car-image-box">
+          <img id="leftImage" src="" alt="Mobil Kiri">
+        </div>
+        <p class="compare-name" id="leftName"></p>
+      </div>
+      <button class="arrow-btn arrow-down" onclick="scrollCar('left', 1)">▼</button>
+    </div>
+
+    <!-- Panel Kanan -->
+    <div class="compare-panel" id="rightPanel">
+      <button class="arrow-btn arrow-up" onclick="scrollCar('right', -1)">▲</button>
+      <div class="car-content">
+        <div class="car-image-box">
+          <img id="rightImage" src="" alt="Mobil Kanan">
+        </div>
+        <p class="compare-name" id="rightName"></p>
+      </div>
+      <button class="arrow-btn arrow-down" onclick="scrollCar('right', 1)">▼</button>
+    </div>
+  </div>
+
+  <div class="compare-action">
+    <button class="compare-btn" onclick="showComparison()">BANDINGKAN</button>
+  </div>
+
+  <!-- Hasil perbandingan -->
+  <div class="compare-result" id="compareResult"></div>
+
+<div class="carousel" id="carousel1" style="margin-top: 0px;">
+  <div class="carousel-track" id="carouselTrack1">
+    <div class="carousel-slide">
+      <img src="img/banner10.jpg" alt="Promo Banner" style="width: 100%; height: auto; padding-top: 50px;" />
+    </div>
+  </div>
+</div>
+
+    <!-- Section Fitur -->
+  <section class="section-fitur">
+    <h2><strong>PT. Jalan Jakarta</strong></h2>
+    <p>Dealer Vauxhall resmi untuk area Jakartan sekitarnya</p>
+
+    <div class="fitur-container">
+  <div class="fitur-item">
+    <i class="fas fa-car"></i>
+    <h3>ATPM Resmi</h3>
+    <p>Merupakan ATPM Resmi dari PT. Jalan Jakarta</p>
+  </div>
+  <div class="fitur-item">
+    <i class="fas fa-shield-alt"></i>
+    <h3>Terpercaya</h3>
+    <p>Memberikan segala info secara tepat dan lengkap</p>
+  </div>
+  <div class="fitur-item">
+    <i class="fas fa-lock"></i>
+    <h3>Aman</h3>
+    <p>Memiliki layanan yang aman untuk setiap transaksi</p>
+  </div>
+  <div class="fitur-item">
+    <i class="fas fa-handshake"></i>
+    <h3>Pelayanan Terbaik</h3>
+    <p>Tingkat kepuasan konsumen yang sangat tinggi</p>
+  </div>
+</div>
+  </section>
+
+
+
+  <!-- Section Testimoni -->
+<section id="testimoni" class="testimoni-section">
+
+  <!-- HEADER (bintang + judul + subjudul) -->
+  <div class="testimoni-header">
+    <div class="testimoni-stars">
+      <i class="fas fa-star star-20"></i>
+      <i class="fas fa-star star-30"></i>
+      <i class="fas fa-star star-40"></i>
+      <i class="fas fa-star star-30"></i>
+      <i class="fas fa-star star-20"></i>
+    </div>
+    <h1 class="testimoni-title">Best Sales</h1>
+    <p class="testimoni-subtitle">Tim dengan penjualan dan layanan terbaik Vauxhall Indonesia</p>
+  </div>
+<hr>
+  <!-- === BAGIAN DUA KOLOM === -->
+  <div class="testimoni-columns">
+
+    <!-- Kolom Kiri: Sales Profile -->
+    <div class="sales-profile">
+      <img src="img/alva.jpg" alt="Sales Head">
+      <h3>Richard Tomas Alva Edison</h3>
+      <p><strong>Sales Head Vauxhall Indonesia</strong></p>
+      <p>
+        Hi, saya merupakan Sales Head dari <a href="#">Vauxhall Indonesia</a> yang berada di bawah naungan PT. Jalan Jakarta.
+        Siap bantu anda dalam pembelian mobil Vauxhall dari proses hingga pengiriman unit ke rumah anda.
+      </p>
+      <a href="https://wa.me/628111299542" target="_blank">+6283213-1212-000</a>
+    </div>
+
+    <!-- Kolom Kanan: Testimoni -->
+    <div class="testimonial-boxes">
+      <div class="testimonial">
+        <div class="profile">
+          <img src="img/testi1.jpg" alt="Bpk. Wijayanto">
+          <div>
+            Bpk. Wijayanto<br>
+            <small>Bogor</small>
+            <p>Recommend banget buat layanannya! Sabar banget bantu semua prosesnya sampai pengiriman ke rumah.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial">
+        <div class="profile">
+          <img src="img/testi2.jpg" alt="Bpk. Wijanarko">
+          <div>
+            Bpk. Wijanarko<br>
+            <small>Jakarta</small>
+            <p>Pembelian kedua di mas Alva, ga pernah ngecewain dari sisi harga, promo dan info-info detail yang kadang kita ga tau.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial">
+        <div class="profile">
+          <img src="img/testi3.jpeg" alt="Bpk. Rahman Wirya">
+          <div>
+            Bpk. Rahman Wirya<br>
+            <small>Jakarta</small>
+            <p>Pembelian kelima di mobil dari mas Edison, ga pernah ngecewain dari sisi harga, promo dan info-info detail yang kadang kita ga tau.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+<!-- Font Awesome CDN -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+<section style="padding: 40px 20px; background-color: #f9f9f9;">
+  <div style="text-align: center; margin-bottom: 30px;">
+    <i class="fas fa-handshake" style="font-size: 40px; color: #EB001E;"></i>
+    <h2 style="margin-top: 10px; font-size: 24px; color: #EB001E;">Support Leasing</h2><br>
+    <p style="color: #666; font-size: 16px;">Kami bekerja sama dengan berbagai perusahaan leasing terpercaya</p>
+  </div>
+
+  <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 30px;">
+  <div style="width: 180px; height: 100px; display: flex; align-items: center; justify-content: center;">
+    <img src="img/lising1.png" alt="Leasing 1" style="max-width: 100%; max-height: 90px;">
+  </div>
+  <div style="width: 180px; height: 100px; display: flex; align-items: center; justify-content: center;">
+    <img src="img/lising2.png" alt="Leasing 2" style="max-width: 100%; max-height: 90px;">
+  </div>
+  <div style="width: 180px; height: 100px; display: flex; align-items: center; justify-content: center;">
+    <img src="img/lising3.png" alt="Leasing 3" style="max-width: 100%; max-height: 90px;">
+  </div>
+  <div style="width: 180px; height: 100px; display: flex; align-items: center; justify-content: center;">
+    <img src="img/lising4.png" alt="Leasing 4" style="max-width: 100%; max-height: 90px;">
+  </div>
+  <div style="width: 180px; height: 100px; display: flex; align-items: center; justify-content: center;">
+    <img src="img/lising5.png" alt="Leasing 5" style="max-width: 100%; max-height: 90px;">
+  </div>
+</div>
+<hr style="width: 100%;">
+<footer class="custom-footer">
+  <div class="footer-container">
+    <div class="footer-column">
+      <div class="logo-text-wrapper">
+        <img src="img/image.png" alt="Logo" class="footer-logo">
+        <span class="logo-text">Vauxhall Vehicle</span>
+      </div>
+        <br>
+        <p>Sales dengan penjualan Terbaik di Jakarta</p>
+    </div>
+
+
+
+    <div class="footer-column">
+      <h4>Tentang Kami</h4>
+      <ul>
+        <li><a href="#">Tentang</a></li>
+        <li><a href="#">Karier</a></li>
+        <li><a href="#">Blog</a></li>
+      </ul>
+    </div>
+    <div class="footer-column">
+      <h4>Bantuan</h4>
+      <ul>
+        <li><a href="#">Pusat Bantuan</a></li>
+        <li><a href="#">Syarat & Ketentuan</a></li>
+        <li><a href="#">Kebijakan Privasi</a></li>
+      </ul>
+    </div>
+    <div class="footer-column">
+      <h4>Hubungi Kami</h4>
+      <p>Email: support@example.com</p>
+      <p>Telp: 021-12345678</p>
+      <div class="footer-socials">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2025 NamaPerusahaan. All rights reserved.</p>
+  </div>
+</footer>
+
+</section>
+  <script>
+  const carDetails = [
+    // Passenger Cars
+    {
+      title: "Vauxhall Corsa",
+      description: `
+        <h3>Spesifikasi</h3>
+        <ul>
+          <li>1.2L Turbocharged Petrol Engine</li>
+          <li>8-speed automatic transmission</li>
+          <li>Infotainment touchscreen 7”</li>
+          <li>LED headlights and taillights</li>
+          <li>Fuel efficiency: 20 km/l</li>
+        </ul>
+      `,
+      colors: {
+        white: { name: "Arctic White", img: "img/corsa-white.png" },
+        grey: { name: "Graphic Grey", img: "img/corsa-grey.png" },
+        red: { name: "Record Red", img: "img/corsa-red.png" },
+        black: { name: "Carbon Black", img: "img/corsa-black.png" }
+      }
+    },
+    {
+      title: "Vauxhall Insignia",
+      description: `
+        <h3>Spesifikasi</h3>
+        <ul>
+          <li>2.0L Turbocharged Engine</li>
+          <li>8-speed automatic transmission</li>
+          <li>Adaptive Cruise Control</li>
+          <li>Fuel efficiency: 16 km/l</li>
+          <li>IntelliLux LED headlights</li>
+        </ul>
+      `,
+      colors: {
+        white: { name: "Summit White", img: "img/insignia-white.png" },
+        grey: { name: "Sovereign Silver", img: "img/insignia-grey.png" },
+        red: { name: "Record Red", img: "img/insignia-red.png" }
+      }
+    },
+    {
+      title: "Vauxhall Astra",
+      description: `
+        <h3>Spesifikasi</h3>
+        <ul>
+          <li>1.4L Turbocharged Engine</li>
+          <li>Automatic 6-speed transmission</li>
+          <li>Advanced Parking Assist</li>
+          <li>Fuel economy: 19.5 km/l</li>
+          <li>Keyless Entry & Start</li>
+        </ul>
+      `,
+      colors: {
+        white: { name: "Arctic White", img: "img/astra-white.png" },
+        yellow: { name: "Electric Yellow", img: "img/astra-yellow.png" },
+        black: { name: "Carbon Black", img: "img/astra-black.png" }
+      }
+    },
+    {
+      title: "Vauxhall New Grandland",
+      description: `
+        <h3>Spesifikasi</h3>
+        <ul>
+          <li>1.6L Turbocharged Engine (Hybrid)</li>
+          <li>12” digital cluster</li>
+          <li>360° Surround Camera</li>
+          <li>Electric tailgate</li>
+          <li>Fuel economy: 17 km/l</li>
+        </ul>
+      `,
+      colors: {
+        white: { name: "Arctic White", img: "img/grand-white.png" },
+        red: { name: "Dark Ruby Red", img: "img/grand-red.png" },
+        grey: { name: "Quartz Grey", img: "img/grand-grey.png" },
+        black: { name: "Carbon Black", img: "img/grand-black.png" }
+      }
+    },
+    // Hatchback & Sedan
+    {
+      title: "Vauxhall New Mokka",
+      description: `
+        <h3>Spesifikasi</h3>
+        <ul>
+          <li>1.2L Turbocharged Petrol Engine</li>
+          <li>10” digital cluster & 7” touchscreen</li>
+          <li>Panoramic sunroof</li>
+          <li>Fuel efficiency: 18 km/l</li>
+          <li>Adaptive cruise control</li>
+        </ul>
+      `,
+      colors: {
+        white: { name: "Arctic White", img: "img/mokka-white.png" },
+        grey: { name: "Contrast Grey", img: "img/mokka-grey.png" },
+        green: { name: "Tropical Green", img: "img/mokka-green.png" },
+        blue: { name: "Colibri Blue", img: "img/mokka-blue.png" },
+        black: { name: "Carbon Black", img: "img/mokka-black.png" }
+      }
+    },
+    {
+      title: "Vauxhall Grandland X",
+      description: `
+        <h3>Spesifikasi</h3>
+        <ul>
+          <li>1.6L Turbocharged Engine (Hybrid)</li>
+          <li>12” digital cluster</li>
+          <li>360° Surround Camera</li>
+          <li>Electric tailgate</li>
+          <li>Fuel economy: 17 km/l</li>
+        </ul>
+      `,
+      colors: {
+        white: { name: "Arctic White", img: "img/grandx-white.png" },
+        grey: { name: "Quartz Grey", img: "img/grandx-grey.png" },
+        blue: { name: "Colibri Blue", img: "img/grandx-blue.png" },
+        red: { name: "Dark Ruby Red", img: "img/grandx-red.png" },
+      }
+    },
+    {
+      title: "Vauxhall Crossland",
+      description: `
+        <h3>Spesifikasi</h3>
+        <ul>
+          <li>1.6L Turbocharged Engine (Hybrid)</li>
+          <li>12” digital cluster</li>
+          <li>360° Surround Camera</li>
+          <li>Electric tailgate</li>
+          <li>Fuel economy: 17 km/l</li>
+        </ul>
+      `,
+      colors: {
+        white: { name: "Jade White", img: "img/cross-white.png" },
+        red: { name: "Hot Red", img: "img/cross-red.png" },
+        black: { name: "Sapphire Black", img: "img/cross-black.png" },
+      }
+    },
+    {
+      title: "Vauxhall Combo Life",
+      description: `
+        <h3>Spesifikasi</h3>
+        <ul>
+          <li>1.6L Turbocharged Engine (Hybrid)</li>
+          <li>Automatic 8-speed transmission</li>
+          <li>Advanced Parking Assist</li>
+          <li>Fuel efficiency: 18 km/l</li>
+          <li>Adaptive Cruise Control</li>
+        </ul>
+      `,
+      colors: {
+        white: { name: "Summit White", img: "img/combo-white.png" },
+        blue: { name: "Blue Metallic", img: "img/combo-blue.png" },
+      }
+    },
+    {
+      title: "Vauxhall Vivaro Life",
+      description: `
+        <h3>Spesifikasi</h3>
+        <ul>
+          <li>1.2L Turbocharged Engine</li>
+          <li>Automatic 6-speed transmission</li>
+          <li>Advanced Safety Features</li>
+          <li>Fuel efficiency: 19 km/l</li>
+          <li>Panoramic Sunroof</li>
+        </ul>
+      `,
+      colors: {
+        white: { name: "Arctic White", img: "img/viva-white.png" },
+        grey: { name: "Quartz Grey", img: "img/viva-grey.png" },
+        green: { name: "Green Army", img: "img/viva-green.png" },
+      }
+    },
+    {
+      title: "Vauxhall Combo Cargo",
+      description: `
+        <h3>Spesifikasi</h3>
+        <ul>
+          <li>1.2L Turbocharged Engine</li>
+          <li>Automatic 6-speed transmission</li>
+          <li>Advanced Safety Features</li>
+          <li>Fuel efficiency: 19 km/l</li>
+          <li>Panoramic Sunroof</li>
+        </ul>
+      `,
+      colors: {
+        white: { name: "White Jade", img: "img/cargo-white.png" },
+        grey: { name: "Moonstone Grey", img: "img/cargo-grey.png" },
+        blue: { name: "Night Blue ", img: "img/cargo-blue.png" },
+      }
+    }
+  ];
+
+let currentOpen = null;
+let currentSection = null;
+
+// Toggle Car Detail Function
+// Toggle Car Detail Function
+function toggleCarDetail(index, section = 'passengerCars') {
+  let detailBox, carTitleTop, carImage, carDescription, colorCircles;
+  
+  // Set section-specific element IDs based on the section clicked
+  if (section === 'suvCrossover') {
+    detailBox = document.getElementById('carDetailSUV');
+    carTitleTop = document.getElementById('carTitleTopSUV');
+    carImage = document.getElementById('carImageSUV');
+    carDescription = document.getElementById('carDescriptionSUV');
+    colorCircles = document.getElementById('colorCirclesSUV');
+  } else if (section === 'hatchbackSedan') {
+    detailBox = document.getElementById('carDetailHatchback');
+    carTitleTop = document.getElementById('carTitleTopHatchback');
+    carImage = document.getElementById('carImageHatchback');
+    carDescription = document.getElementById('carDescriptionHatchback');
+    colorCircles = document.getElementById('colorCirclesHatchback');
+  } else {
+    detailBox = document.getElementById('carDetail');
+    carTitleTop = document.getElementById('carTitleTop');
+    carImage = document.getElementById('carImage');
+    carDescription = document.getElementById('carDescription');
+    colorCircles = document.getElementById('colorCircles');
+  }
+
+  // If the same car is clicked, close the details
+  if (currentOpen === index && currentSection === section) {
+    detailBox.style.display = 'none';
+    carTitleTop.innerText = "";
+    currentOpen = null;
+    currentSection = null;
+    return;
+  }
+
+  // Close any previously open details if another section is selected
+  if (currentOpen !== null && currentSection !== section) {
+    // Close detail box based on the previous section
+    const prevDetailBox = currentSection === 'hatchbackSedan' 
+      ? document.getElementById('carDetailHatchback') 
+      : currentSection === 'suvCrossover' 
+        ? document.getElementById('carDetailSUV') 
+        : document.getElementById('carDetail');
+    const prevCarTitleTop = currentSection === 'hatchbackSedan' 
+      ? document.getElementById('carTitleTopHatchback') 
+      : currentSection === 'suvCrossover' 
+        ? document.getElementById('carTitleTopSUV') 
+        : document.getElementById('carTitleTop');
+    prevDetailBox.style.display = 'none';
+    prevCarTitleTop.innerText = "";
+  }
+
+  // Get the selected car details
+  const car = carDetails[index];
+  carTitleTop.innerText = car.title;
+  carDescription.innerHTML = car.description;
+  colorCircles.innerHTML = '';
+
+  // Add color options to the car details
+  for (const [colorKey, colorInfo] of Object.entries(car.colors)) {
+    const option = document.createElement('div');
+    option.className = 'color-option';
+    option.onclick = () => {
+      carImage.src = colorInfo.img;
+      colorCircles.querySelectorAll('.color-option').forEach(opt => opt.classList.remove('active'));
+      option.classList.add('active');
+    };
+
+    const circle = document.createElement('div');
+    circle.className = 'color-circle';
+    circle.style.backgroundColor = colorKey;
+
+    const label = document.createElement('span');
+    label.innerText = colorInfo.name;
+
+    option.appendChild(circle);
+    option.appendChild(label);
+    colorCircles.appendChild(option);
+  }
+
+  carImage.src = Object.values(car.colors)[0].img;
+  colorCircles.querySelector('.color-option')?.classList.add('active');
+  detailBox.style.display = 'flex';
+  currentOpen = index;
+  currentSection = section;
+}
+
+
+
+  const navbar = document.getElementById('navbar');
+  let lastScrollTop = 0;
+
+  window.addEventListener('scroll', () => {
+    const currentScroll = window.pageYOffset || document.documentElement.scrollTop;
+
+    if (currentScroll > lastScrollTop && currentScroll > 100) {
+      // Scroll ke bawah
+      navbar.style.top = '-100px';
+    } else {
+      // Scroll ke atas
+      navbar.style.top = '0';
+    }
+
+    // Tambahkan class 'scrolled' saat scroll lebih dari 50px
+    if (currentScroll > 50) {
+      navbar.classList.add('scrolled');
+    } else {
+      navbar.classList.remove('scrolled');
+    }
+
+    lastScrollTop = currentScroll <= 0 ? 0 : currentScroll;
+  });
+
+  // Carousel Setup
+  function setupCarousel(trackId, prevBtnId, nextBtnId) {
+    const track = document.getElementById(trackId);
+    const prevBtn = document.getElementById(prevBtnId);
+    const nextBtn = document.getElementById(nextBtnId);
+    const slides = track.querySelectorAll('.carousel-slide');
+    let index = 0;
+
+    function updateCarousel() {
+      const slideWidth = slides[0].getBoundingClientRect().width;
+      track.style.transform = `translateX(-${index * slideWidth}px)`;
+    }
+
+    prevBtn.addEventListener('click', () => {
+      if (index > 0) index--;
+      updateCarousel();
+    });
+
+    nextBtn.addEventListener('click', () => {
+      if (index < slides.length - 1) index++;
+      updateCarousel();
+    });
+  }
+
+  window.onload = () => {
+    setupCarousel('carouselTrack', 'prevBtn', 'nextBtn');
+  };
+  
+  function toggleNav() {
+  document.getElementById("navLinks").classList.toggle("active");
+}
+</script>
+
+
+  <script src="script.js"></script>
+
+</body>
+</html>
